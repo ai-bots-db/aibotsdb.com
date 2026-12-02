@@ -1,0 +1,1 @@
+AI Bots DB: open database of AI crawlers & bots like GPTBot, ClaudeBot and PerplexityBot.

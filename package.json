@@ -1,0 +1,28 @@
+{
+  "name": "aibotsdb-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The website for AI Bots DB: every AI bot on the web, in one open list.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ai-bots-db": "^1.1.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
